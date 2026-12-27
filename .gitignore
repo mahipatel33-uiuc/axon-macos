@@ -1,0 +1,15 @@
+.build/
+.swiftpm/
+AXON.app/
+.DS_Store
+AXON Backups/
+*.app/
+*.gguf
+.env
+.env.*
+*.key
+*.p12
+*.sqlite*
+*.docx
+*.pdf
+Downloads-cleanup.html

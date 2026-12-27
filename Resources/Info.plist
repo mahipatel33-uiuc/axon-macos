@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>AXON</string>
+<key>CFBundleExecutable</key><string>AXON</string>
+<key>CFBundleIdentifier</key><string>local.axon.companion</string>
+<key>CFBundleVersion</key><string>18</string>
+<key>CFBundleShortVersionString</key><string>3.2</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>AXON.icns</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSCalendarsFullAccessUsageDescription</key><string>Import upcoming event titles and dates into your local AXON map when requested.</string>
+<key>NSRemindersFullAccessUsageDescription</key><string>Import upcoming reminder titles and due dates when requested.</string>
+<key>LSUIElement</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSMicrophoneUsageDescription</key><string>Listen to voice commands or a local wake phrase only when you enable listening.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Transcribe spoken commands using on-device recognition. AXON does not use cloud transcription.</string>
+</dict></plist>
