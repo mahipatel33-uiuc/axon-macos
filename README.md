@@ -5,6 +5,12 @@
 
 AXON is a Mac menu bar assistant for interrupted work. Pause a focus session, leave a checkpoint, switch projects, then return to the task with your next step and selected workspace resources.
 
+![Review tasks, edit priorities and return to the active focus session.](demo/walkthrough.gif)
+
+*Review tasks, edit priorities and return to the active focus session. Shown with sample data.* [View a still image](demo/tasks.png)
+
+## How it works
+
 ```mermaid
 stateDiagram-v2
     [*] --> Working: Start focus
