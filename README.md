@@ -7,13 +7,13 @@ AXON is a Mac menu bar assistant for interrupted work. Pause a focus session, le
 
 ## AXON demo
 
-[**Watch or download the 28-second MP4**](https://raw.githubusercontent.com/mahipatel33-uiuc/axon-macos/main/demo/AXON-Demo.mp4) · [Task board walkthrough](demo/walkthrough.gif) · [Still image](demo/tasks.png)
+[**Watch or download the 36-second MP4**](https://raw.githubusercontent.com/mahipatel33-uiuc/axon-macos/main/demo/AXON-Demo.mp4) · [Task board walkthrough](demo/walkthrough.gif) · [Still image](demo/tasks.png)
 
-A lab meeting is coming up. Watch AXON save the last completed slide, show the next step and resume a paused timer with 17 minutes and 7 seconds left.
+Say “Plan tomorrow” to preview three work sessions before approving them. See how AXON saves a checkpoint mid-slide, resumes the timer and keeps a private journal separate from assistant memory.
 
-![AXON sample workflow from task capture through a checkpoint, resuming focus and completing the slide deck](demo/AXON-Demo.gif)
+![AXON shows the microphone, proposed schedule, focus checkpoint and encrypted journal](demo/AXON-Demo.gif)
 
-*Captioned walkthrough using AXON screens and sample data. The timer is advanced for the demo.*
+*The demo uses sample tasks and a sample journal entry. The voice input is simulated, and the timer is advanced for the walkthrough. The MP4 includes audio.*
 
 ## How it works
 
